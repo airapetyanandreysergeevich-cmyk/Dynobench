@@ -1,0 +1,24 @@
+{
+ "id": "city",
+ "version": 1,
+ "title": "Сцена «Город»",
+ "name": "city-1.zip",
+ "size": 1274162108,
+ "sha256": "a58964ff13a23aec66e8a99b801024ae868fbf240228afdbf8bf8b700d0daf3a",
+ "godot": "4.5.1.stable.official.f62fdbde1",
+ "parts": [
+  "city-1.zip.part00",
+  "city-1.zip.part01",
+  "city-1.zip.part02",
+  "city-1.zip.part03",
+  "city-1.zip.part04",
+  "city-1.zip.part05",
+  "city-1.zip.part06",
+  "city-1.zip.part07",
+  "city-1.zip.part08",
+  "city-1.zip.part09",
+  "city-1.zip.part10",
+  "city-1.zip.part11",
+  "city-1.zip.part12"
+ ]
+}
