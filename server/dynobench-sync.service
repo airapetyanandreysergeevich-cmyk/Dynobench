@@ -1,0 +1,9 @@
+[Unit]
+Description=DynoBench: забрать новую версию с GitHub и опубликовать
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/dynobench-sync
+TimeoutStartSec=3600

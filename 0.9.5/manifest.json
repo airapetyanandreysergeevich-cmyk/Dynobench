@@ -1,0 +1,53 @@
+{
+ "version": "0.9.5",
+ "date": "2026-11-13",
+ "notes": [
+  "«Горизонт событий»: видно, что держит частоту видеокарты — лимит мощности, температура, драйвер или ничего; на стенде, в журнале и в итоге",
+  "При старте теста драйверу запрещено ждать обновления монитора — карта не простаивает между кадрами"
+ ],
+ "files": [
+  {
+   "kind": "setup",
+   "name": "DynoBench-0.9.5-setup.exe",
+   "size": 120464464,
+   "sha256": "8808a429a3564dc4cc24e4dfe1a322c2a0aec64c28783d7c3df378c6585d571e",
+   "parts": [
+    "DynoBench-0.9.5-setup.exe.part00",
+    "DynoBench-0.9.5-setup.exe.part01"
+   ]
+  },
+  {
+   "kind": "iso",
+   "name": "DynoBench-0.9.5.iso",
+   "size": 1576822784,
+   "sha256": "1e9fa16ae267510c5638ca162fff53314e9ee4c0db9bd323f4d11ee23ddd6f3c",
+   "parts": [
+    "DynoBench-0.9.5.iso.part00",
+    "DynoBench-0.9.5.iso.part01",
+    "DynoBench-0.9.5.iso.part02",
+    "DynoBench-0.9.5.iso.part03",
+    "DynoBench-0.9.5.iso.part04",
+    "DynoBench-0.9.5.iso.part05",
+    "DynoBench-0.9.5.iso.part06",
+    "DynoBench-0.9.5.iso.part07",
+    "DynoBench-0.9.5.iso.part08",
+    "DynoBench-0.9.5.iso.part09",
+    "DynoBench-0.9.5.iso.part10",
+    "DynoBench-0.9.5.iso.part11",
+    "DynoBench-0.9.5.iso.part12",
+    "DynoBench-0.9.5.iso.part13",
+    "DynoBench-0.9.5.iso.part14",
+    "DynoBench-0.9.5.iso.part15"
+   ]
+  },
+  {
+   "kind": "src",
+   "name": "DynoBench-0.9.5-src.tar.gz",
+   "size": 5084487,
+   "sha256": "4eeb8e2249fc0be9f96f989bf6aab6df40fdfc604010c5549b4838e9e5cf79d7",
+   "parts": [
+    "DynoBench-0.9.5-src.tar.gz.part00"
+   ]
+  }
+ ]
+}
